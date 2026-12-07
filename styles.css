@@ -291,6 +291,15 @@ h1, h2, h3, p { margin: 0; }
   .solution-list .sol:hover strong { transform: translateX(14px); color: var(--mauve); }
 }
 
+/* Soluções: "Pra quem quer" em serif + produto em destaque */
+.solution-list strong { text-wrap: balance; }
+.solution-list .pq { font-family: var(--f-serif); font-style: italic; font-weight: 400; letter-spacing: 0; color: var(--muted-dark); transition: color .3s; }
+.solution-list .sol b { color: var(--ink); font-weight: 700; transition: color .3s; }
+@media (hover: hover) {
+  .solution-list .sol:hover .pq { color: var(--muted); }
+  .solution-list .sol:hover b { color: var(--paper); }
+}
+
 /* Contato: sublinhado desenhado em "você" */
 .contact h2 .draw { position: relative; white-space: nowrap; }
 .contact h2 .draw::after {
