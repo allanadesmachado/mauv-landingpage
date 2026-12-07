@@ -269,14 +269,14 @@ h1, h2, h3, p { margin: 0; }
 .no-js [data-reveal], .no-js [data-reveal-group] > * { opacity: 1; transform: none; }
 
 /* Pilares: luz que segue o cursor + leve elevação */
-.pillars li { position: relative; padding: 28px 24px 28px 20px; margin-left: -20px; border-radius: 4px; }
+.pillars li { position: relative; padding: 28px 24px 28px 0; }
 .pillars li::before {
-  content: ""; position: absolute; inset: 0; border-radius: inherit; opacity: 0; transition: opacity .3s; pointer-events: none;
+  content: ""; position: absolute; inset: 0 8px 0 -16px; border-radius: 4px; opacity: 0; transition: opacity .3s; pointer-events: none;
   background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(180,138,174,.16), transparent 70%);
 }
 .pillars li:hover::before { opacity: 1; }
-.pillars li strong { transition: color .25s, transform .35s cubic-bezier(.2,.7,.2,1); }
-.pillars li:hover strong { color: var(--mauve); transform: translateX(4px); }
+.pillars li strong { transition: color .25s; }
+.pillars li:hover strong { color: var(--mauve); }
 
 /* Soluções: faixa que preenche a linha no hover */
 .solution-list .sol { position: relative; isolation: isolate; cursor: default; }

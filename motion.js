@@ -61,7 +61,7 @@
   document.querySelectorAll('.pillars li').forEach(function (li) {
     li.addEventListener('pointermove', function (e) {
       var r = li.getBoundingClientRect();
-      li.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      li.style.setProperty('--mx', (e.clientX - r.left + 16) + 'px');
       li.style.setProperty('--my', (e.clientY - r.top) + 'px');
     });
   });
