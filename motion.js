@@ -13,10 +13,28 @@
   if (reduce || !('IntersectionObserver' in window)) {
     targets.forEach(function (el) { el.classList.add('in'); });
   } else {
+    // repete sempre: entra ao aparecer, sai ao deixar a tela (para baixo ou para cima)
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+      entries.forEach(function (e) {
+        var el = e.target;
+        if (e.intersectionRatio >= 0.12) {
+          el.classList.add('in');
+        } else if (!e.isIntersecting) {
+          el.classList.remove('in');
+          // saiu por cima -> ao voltar, entra vindo de cima
+          el.classList.toggle('from-top', e.boundingClientRect.top < 0);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: [0, 0.12] });
     targets.forEach(function (el) { io.observe(el); });
+
+    // topo: reapresenta a entrada do título quando a pessoa volta ao início
+    var top = document.querySelector('.top');
+    if (top) {
+      new IntersectionObserver(function (entries) {
+        top.classList.toggle('off', !entries[0].isIntersecting);
+      }).observe(top);
+    }
   }
   if (reduce) return;
 

@@ -235,6 +235,9 @@ h1, h2, h3, p { margin: 0; }
 .site-header { animation: fadeDown .8s both ease-out; }
 @keyframes fadeDown { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: none; } }
 
+/* Fora da tela: pausa a entrada para ela recomeçar ao voltar */
+.top.off .hero-title .w, .top.off .hero-in, .top.off .hero-kicker { animation: none; opacity: 0; }
+
 /* Botões: seta, brilho e efeito magnético */
 .btn { position: relative; overflow: hidden; transition: background-color .2s, color .2s, border-color .2s, transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
 .btn .arr { display: inline-block; margin-left: 6px; transition: transform .25s; }
@@ -265,6 +268,7 @@ h1, h2, h3, p { margin: 0; }
   transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1);
   transition-delay: calc(var(--k, 0) * 90ms);
 }
+.from-top[data-reveal], [data-reveal-group] > .from-top { transform: translateY(-32px); }
 .in[data-reveal], [data-reveal-group] > .in { opacity: 1; transform: none; }
 .no-js [data-reveal], .no-js [data-reveal-group] > * { opacity: 1; transform: none; }
 
