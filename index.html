@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,8 +10,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.remove("no-js")</script>
 </head>
 <body>
+  <div class="top">
+  <!-- Fundo com profundidade: orbes de luz + grade, com parallax -->
+  <div class="hero-bg" aria-hidden="true">
+    <div class="orb orb-1" data-depth="40"></div>
+    <div class="orb orb-2" data-depth="-60"></div>
+    <div class="orb orb-3" data-depth="25"></div>
+    <div class="grid-lines" data-depth="10"></div>
+    <div class="grain"></div>
+  </div>
   <header class="wrap site-header">
     <a href="#top" class="wm" aria-label="MAUV — início"><span>M</span><span>A</span><span class="u">u</span><span>V</span></a>
     <nav class="mono site-nav" aria-label="Principal">
@@ -29,20 +39,29 @@
   <main>
     <!-- Hero -->
     <section id="top" class="wrap hero">
-      <span class="mono accent">Estúdio de tecnologia &amp; design — BR ↔ Worldwide</span>
-      <h1>Tecnologia que trabalha. Design que <em>fala por você</em>.</h1>
-      <div class="hero-foot">
+      <span class="mono accent hero-kicker"><i class="dot"></i>Estúdio de tecnologia &amp; design — BR ↔ Worldwide</span>
+      <h1 class="hero-title" aria-label="Tecnologia que trabalha. Design que fala por você."><span class="w" style="--i:0" aria-hidden="true">Tecnologia</span> <span class="w" style="--i:1" aria-hidden="true">que</span> <span class="w" style="--i:2" aria-hidden="true">trabalha.</span> <span class="w" style="--i:3" aria-hidden="true">Design</span> <span class="w" style="--i:4" aria-hidden="true">que</span> <em class="w" style="--i:5" aria-hidden="true">fala por você</em><span class="w" style="--i:6" aria-hidden="true">.</span></h1>
+      <div class="hero-foot hero-in">
         <p>Criamos sites, lojas, apps e identidades que dão escala ao seu negócio, automatizam o que toma seu tempo e fazem sua marca parecer do tamanho que ela quer ser.</p>
         <div class="btn-row">
-          <a href="#contato" class="btn btn-accent">Começar um projeto</a>
+          <a href="#contato" class="btn btn-accent magnetic">Começar um projeto <span class="arr" aria-hidden="true">→</span></a>
           <!-- <a href="#projetos" class="btn btn-outline">Ver projetos</a> (reativar junto com a seção Projetos) -->
         </div>
       </div>
     </section>
+  </div>
+
+    <!-- Faixa de serviços em movimento -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>E-commerce</span><span>Sites &amp; landing pages</span><span>Apps</span><span>Infoprodutos</span><span>Identidade visual</span><span>Automação</span>
+        <span>E-commerce</span><span>Sites &amp; landing pages</span><span>Apps</span><span>Infoprodutos</span><span>Identidade visual</span><span>Automação</span>
+      </div>
+    </div>
 
     <!-- Pilares -->
     <section class="wrap pillars-section">
-      <ul class="pillars">
+      <ul class="pillars" data-reveal-group>
         <li><span class="mono">/01</span><strong>Escala</strong><span>Estruturas que aguentam crescer sem refazer tudo.</span></li>
         <li><span class="mono">/02</span><strong>Automação</strong><span>Vendas, cadastros e respostas que rodam sozinhos.</span></li>
         <li><span class="mono">/03</span><strong>Presença</strong><span>Uma marca reconhecível em cada ponto de contato.</span></li>
@@ -53,16 +72,16 @@
     <!-- Soluções -->
     <section id="solucoes" class="solutions">
       <div class="wrap stack-40">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <h2>O que você ganha, <i>não só</i> o que entregamos.</h2>
           <span class="mono">02 — Soluções</span>
         </div>
-        <ol class="solution-list">
-          <li><span class="mono">01</span><strong>Vendas que escalam</strong><span>E-commerce · lojas próprias, integradas e prontas para crescer</span></li>
-          <li><span class="mono">02</span><strong>Presença que converte</strong><span>Sites e landing pages · rápidos, claros e feitos para vender</span></li>
-          <li><span class="mono">03</span><strong>Operação no automático</strong><span>Apps e produtos digitais · ferramentas sob medida para o seu processo</span></li>
-          <li><span class="mono">04</span><strong>Lançamentos que vendem</strong><span>Design para infoprodutos · páginas, criativos e área de membros</span></li>
-          <li><span class="mono">05</span><strong>Uma marca que parece grande</strong><span>Identidade visual · conceito, sistema e aplicações</span></li>
+        <ol class="solution-list" data-reveal-group>
+          <li class="sol"><span class="mono">01</span><strong>Vendas que escalam</strong><span>E-commerce · lojas próprias, integradas e prontas para crescer</span></li>
+          <li class="sol"><span class="mono">02</span><strong>Presença que converte</strong><span>Sites e landing pages · rápidos, claros e feitos para vender</span></li>
+          <li class="sol"><span class="mono">03</span><strong>Operação no automático</strong><span>Apps e produtos digitais · ferramentas sob medida para o seu processo</span></li>
+          <li class="sol"><span class="mono">04</span><strong>Lançamentos que vendem</strong><span>Design para infoprodutos · páginas, criativos e área de membros</span></li>
+          <li class="sol"><span class="mono">05</span><strong>Uma marca que parece grande</strong><span>Identidade visual · conceito, sistema e aplicações</span></li>
         </ol>
       </div>
     </section>
@@ -96,9 +115,9 @@
   <!-- Contato / rodapé -->
   <footer id="contato" class="contact">
     <div class="wrap stack-48">
-      <div class="contact-head">
-        <h2>Vamos construir algo em torno de <i>você</i>.</h2>
-        <a href="mailto:mauvtechedesign@gmail.com" class="btn btn-dark btn-lg">Começar um projeto</a>
+      <div class="contact-head" data-reveal>
+        <h2>Vamos construir algo em torno de <i class="draw">você</i>.</h2>
+        <a href="mailto:mauvtechedesign@gmail.com" class="btn btn-dark btn-lg magnetic">Começar um projeto <span class="arr" aria-hidden="true">→</span></a>
       </div>
       <div id="estudio" class="mono contact-foot">
         <span>MAUV Tech &amp; Design Studio</span>
@@ -109,6 +128,7 @@
     </div>
   </footer>
 
+  <script src="motion.js" defer></script>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
