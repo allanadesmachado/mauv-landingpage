@@ -329,3 +329,67 @@ h1, h2, h3, p { margin: 0; }
   .project-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* =====================================================
+   VIDRO (glass) — detalhes translúcidos sobre as luzes malva
+   ===================================================== */
+:root {
+  --glass-bg: rgba(242,239,234,.045);
+  --glass-bg-hover: rgba(242,239,234,.08);
+  --glass-line: rgba(242,239,234,.12);
+  --glass-hi: inset 0 1px 0 rgba(255,255,255,.10);
+  --glass-blur: blur(18px) saturate(150%);
+}
+
+/* Cabeçalho: barra de vidro flutuante */
+.site-header { margin-top: 12px; padding-block: 12px; }
+.site-header::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 0 calc(clamp(20px, 4vw, 64px) - 14px);
+  border-radius: 999px; border: 1px solid var(--glass-line);
+  background: var(--glass-bg); box-shadow: var(--glass-hi), 0 20px 50px -30px rgba(0,0,0,.6);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+}
+.site-header .wm { padding-left: 6px; }
+
+/* Topo mais enxuto: título + um botão */
+.hero { gap: clamp(24px, 4vh, 40px); padding-top: clamp(40px, min(7vw, 9vh), 112px); }
+.hero-foot { justify-content: flex-start; }
+
+/* Selo do topo em vidro */
+.hero-kicker {
+  align-self: flex-start; padding: 8px 14px; border-radius: 999px;
+  border: 1px solid var(--glass-line); background: var(--glass-bg); box-shadow: var(--glass-hi);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+}
+
+/* Faixa de serviços em vidro */
+.marquee { background: rgba(242,239,234,.025); border-color: var(--glass-line); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); }
+
+/* Pilares: cartões de vidro sobre uma luz malva */
+.pillars-section { position: relative; isolation: isolate; }
+.pillars-section::before {
+  content: ""; position: absolute; z-index: -1; inset: -10% 0 0; pointer-events: none;
+  background:
+    radial-gradient(40vmax 26vmax at 18% 40%, rgba(122,82,116,.45), transparent 70%),
+    radial-gradient(34vmax 22vmax at 82% 70%, rgba(180,138,174,.28), transparent 70%);
+}
+.pillars { border-top: 0; gap: 14px; }
+.pillars li {
+  padding: 28px 24px; border-radius: 16px;
+  border: 1px solid var(--glass-line); background: var(--glass-bg); box-shadow: var(--glass-hi);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  transition: background-color .3s, border-color .3s, transform .4s cubic-bezier(.2,.7,.2,1);
+}
+.pillars li::before { inset: 0; border-radius: inherit; }
+.pillars li:hover { background: var(--glass-bg-hover); border-color: rgba(180,138,174,.45); }
+
+/* Botão contorno vira vidro */
+.btn-outline { background: var(--glass-bg); border-color: var(--glass-line); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header::before, .hero-kicker, .pillars li { background: rgba(42,38,41,.85); }
+}
+@media (max-width: 640px) {
+  .site-header::before { border-radius: 24px; }
+}

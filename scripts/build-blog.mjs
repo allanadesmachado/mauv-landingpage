@@ -19,6 +19,7 @@ const ORIGIN = cfg.siteUrl.replace(/\/$/, '');   // e.g. https://allanadesmachad
 const abs = (p = '') => ORIGIN + BASE + p.replace(/^\//, '');
 const rel = (p = '') => BASE + p.replace(/^\//, '');
 
+const NL = cfg.newsletter !== false; // newsletter form on/off (site.config.json)
 const errors = [];
 const warnings = [];
 
@@ -159,7 +160,7 @@ const header = (active) => `
     <nav class="mono site-nav" aria-label="Main">
       <a href="${rel('#solucoes')}">Services</a>
       <a href="${rel('blog/')}"${active === 'blog' ? ' aria-current="page"' : ''}>Journal</a>
-      <a href="#newsletter">Newsletter</a>
+      ${NL ? '<a href="#newsletter">Newsletter</a>' : ''}
       <a href="${rel('#contato')}">Contact</a>
     </nav>
     <div class="header-actions">
@@ -167,7 +168,7 @@ const header = (active) => `
     </div>
   </header>`;
 
-const newsletterBlock = (heading = 'Get the next article <i>in your inbox</i>.') => `
+const newsletterBlock = (heading = 'Get the next article <i>in your inbox</i>.') => !NL ? '' : `
   <section id="newsletter" class="nl" aria-labelledby="nl-title">
     <div class="wrap nl-inner">
       <div class="nl-copy">
@@ -195,12 +196,12 @@ const footer = () => `
       <a href="mailto:${cfg.contactEmail}">${cfg.contactEmail}</a>
       <a href="${cfg.instagram}" target="_blank" rel="noopener">Instagram — @mauvstudio_</a>
       <a href="${rel('blog/feed.xml')}">RSS</a>
-      <a href="${rel('privacy/')}">Privacy</a>
+      ${NL ? `<a href="${rel('privacy/')}">Privacy</a>` : ''}
       <span>© ${new Date().getFullYear()}</span>
     </div>
   </footer>
-  <script>window.MAUV_NEWSLETTER=${JSON.stringify(cfg.newsletterEndpoint)}</script>
-  <script src="${rel('newsletter.js')}" defer></script>
+  ${NL ? `<script>window.MAUV_NEWSLETTER=${JSON.stringify(cfg.newsletterEndpoint)}</script>
+  <script src="${rel('newsletter.js')}" defer></script>` : ''}
 </body>
 </html>
 `;
@@ -239,7 +240,7 @@ const card = (p) => `
     </section>
   </div>
   <main class="wrap blog-list">
-    ${posts.length ? `<ol class="post-grid">${posts.map(card).join('')}\n    </ol>` : '<p class="empty">The first article is on its way. Subscribe below to get it.</p>'}
+    ${posts.length ? `<ol class="post-grid">${posts.map(card).join('')}\n    </ol>` : '<p class="empty">The first article is on its way.</p>'}
   </main>
   ${newsletterBlock()}
   ${footer()}`);
@@ -390,7 +391,7 @@ const urls = [
   { loc: abs(), lastmod: today, priority: '1.0' },
   { loc: abs('blog/'), lastmod: posts[0]?.date || today, priority: '0.8' },
   ...posts.map((p) => ({ loc: abs(p.url), lastmod: p.updated || p.date, priority: '0.7' })),
-  { loc: abs('privacy/'), lastmod: today, priority: '0.2' },
+  ...(NL ? [{ loc: abs('privacy/'), lastmod: today, priority: '0.2' }] : []),
 ];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

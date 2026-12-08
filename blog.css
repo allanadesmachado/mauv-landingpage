@@ -118,3 +118,30 @@
   .nl-row input { padding: 12px 14px; }
   .prose { font-size: 17px; }
 }
+
+/* ===== Vidro (glass) no blog ===== */
+.blog-list { position: relative; isolation: isolate; }
+.blog-list::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(36vmax 26vmax at 12% 30%, rgba(122,82,116,.5), transparent 70%),
+    radial-gradient(30vmax 22vmax at 88% 75%, rgba(180,138,174,.3), transparent 70%);
+}
+.post-card a {
+  border-radius: 18px; border: 1px solid var(--glass-line); background: var(--glass-bg); box-shadow: var(--glass-hi), 0 30px 60px -40px rgba(0,0,0,.7);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+}
+.post-card a:hover { background: var(--glass-bg-hover); border-color: rgba(180,138,174,.55); }
+/* cartões "Keep reading" sobre o creme: vidro claro */
+.related .post-card a {
+  background: rgba(255,255,255,.45); border-color: rgba(255,255,255,.7);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 24px 50px -36px rgba(20,18,20,.35);
+}
+.related .post-card a:hover { background: rgba(255,255,255,.7); border-color: var(--mauve-deep); }
+.related { position: relative; isolation: isolate; }
+.related::before {
+  content: ""; position: absolute; z-index: -1; inset: 10% 0 -10%; pointer-events: none;
+  background: radial-gradient(30vmax 18vmax at 30% 60%, rgba(180,138,174,.35), transparent 70%);
+}
+.toc { padding: 20px; border-radius: 16px; background: rgba(255,255,255,.45); border: 1px solid rgba(255,255,255,.7);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); }

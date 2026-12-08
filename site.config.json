@@ -10,5 +10,6 @@
   "instagram": "https://www.instagram.com/mauvstudio_/",
   "defaultImage": "assets/og-default.png",
   "newsletterEndpoint": "https://udaeznhayvavpljhhfyw.supabase.co/functions/v1/newsletter",
-  "googleSiteVerification": ""
+  "googleSiteVerification": "",
+  "newsletter": false
 }
