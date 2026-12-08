@@ -3,6 +3,7 @@ title: "Hiring a design studio abroad: a practical guide"
 description: "How to hire a design or web studio in another country without surprises: scoping, time zones, contracts, IP, payments and red flags."
 date: 2026-12-08
 tags: [hiring, process, international]
+key: hiring-a-studio
 ---
 
 Hiring a studio in another country used to feel like a gamble. Today it is routine for small businesses in the US, Canada and the Netherlands to work with designers and developers in Brazil, Portugal, Poland or Argentina. The rates are often lower, but the real reason most companies stay is simpler: a good remote studio ships the same quality, on a schedule, with less overhead than hiring in-house.

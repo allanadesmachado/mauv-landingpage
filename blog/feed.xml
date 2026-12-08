@@ -1,106 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-  <title>MAUV Journal</title>
+  <title>Blog MAUV</title>
   <link>https://allanadesmachado.github.io/mauv-landingpage/blog/</link>
-  <description>Practical notes on websites, e-commerce and brand identity for small businesses in the US, Canada and the Netherlands, from a design and technology studio.</description>
-  <language>en</language>
+  <description>Conteúdo prático sobre sites, lojas virtuais e identidade visual para pequenas e médias empresas brasileiras que querem vender mais e crescer com a marca certa.</description>
+  <language>pt-BR</language>
   <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
   <atom:link href="https://allanadesmachado.github.io/mauv-landingpage/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>Hiring a design studio abroad: a practical guide</title>
-    <link>https://allanadesmachado.github.io/mauv-landingpage/blog/hiring-a-design-studio-abroad/</link>
-    <guid isPermaLink="true">https://allanadesmachado.github.io/mauv-landingpage/blog/hiring-a-design-studio-abroad/</guid>
+    <title>Como contratar um estúdio para criar seu site ou sua marca</title>
+    <link>https://allanadesmachado.github.io/mauv-landingpage/blog/como-contratar-um-estudio-de-design/</link>
+    <guid isPermaLink="true">https://allanadesmachado.github.io/mauv-landingpage/blog/como-contratar-um-estudio-de-design/</guid>
     <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-    <description>How to hire a design or web studio in another country without surprises: scoping, time zones, contracts, IP, payments and red flags.</description>
-    <content:encoded><![CDATA[<p>Hiring a studio in another country used to feel like a gamble. Today it is routine for small businesses in the US, Canada and the Netherlands to work with designers and developers in Brazil, Portugal, Poland or Argentina. The rates are often lower, but the real reason most companies stay is simpler: a good remote studio ships the same quality, on a schedule, with less overhead than hiring in-house.</p>
-<p>This guide is the checklist we wish every client had before their first call with any studio, including us.</p>
-<h2 id="start-with-the-outcome-not-the-deliverable">Start with the outcome, not the deliverable</h2>
-<p>&quot;We need a new website&quot; is a deliverable. &quot;We need qualified leads from Google instead of only referrals&quot; is an outcome. A studio can only price and plan well when it knows the outcome, because it decides what actually goes into the project: how many pages, whether you need a blog, whether the site needs to integrate with your CRM.</p>
-<p>Before you contact anyone, write down in a few lines:</p>
+    <description>Guia prático para contratar um estúdio de design e tecnologia sem dor de cabeça: briefing, escopo, contrato, direitos autorais, pagamento e sinais de alerta.</description>
+    <content:encoded><![CDATA[<p>Contratar alguém para fazer o site, a loja virtual ou a identidade visual da sua empresa não precisa ser uma aposta. A diferença entre um projeto que entrega no prazo e um que se arrasta por meses quase nunca está no talento de quem faz. Está no que foi combinado antes de começar.</p>
+<p>Este é o checklist que gostaríamos que todo cliente tivesse em mãos antes da primeira conversa com qualquer estúdio, inclusive com a gente.</p>
+<h2 id="comece-pelo-resultado-nao-pela-entrega">Comece pelo resultado, não pela entrega</h2>
+<p>&quot;Preciso de um site novo&quot; é uma entrega. &quot;Quero parar de depender só de indicação e receber pedidos de orçamento pelo Google&quot; é um resultado. Só com o resultado na mesa o estúdio consegue dizer o que realmente entra no projeto: quantas páginas, se vale ter blog, se precisa integrar com o WhatsApp ou com o sistema que você já usa.</p>
+<p>Antes de pedir orçamento, escreva em poucas linhas:</p>
 <ul>
-<li><strong>The business goal.</strong> More sales, more leads, a launch date, a rebrand before a fundraise.</li>
-<li><strong>Who the audience is.</strong> Country, language, what they search for, what makes them trust a company.</li>
-<li><strong>What exists today.</strong> Current site, brand files, analytics access, the tools your team already uses.</li>
-<li><strong>Your constraints.</strong> Budget range, deadline, who on your side approves the work.</li>
+<li><strong>O objetivo do negócio.</strong> Vender mais, gerar contatos, lançar um produto, reposicionar a marca.</li>
+<li><strong>Quem é o seu cliente.</strong> Onde ele está, o que pesquisa, o que faz ele confiar em uma empresa.</li>
+<li><strong>O que já existe.</strong> Site atual, logo e arquivos da marca, acesso ao Google Analytics, redes sociais.</li>
+<li><strong>Suas condições.</strong> Faixa de investimento, prazo e quem aprova o trabalho do seu lado.</li>
 </ul>
-<p>A one-page brief like this saves weeks of back-and-forth and makes quotes from different studios comparable.</p>
-<h2 id="time-zones-are-a-feature-if-you-plan-for-them">Time zones are a feature if you plan for them</h2>
-<p>Brazil is a good example of why distance matters less than people think. Brasília time is UTC−3 all year, with no daylight saving time. That puts it:</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>Your city</th>
-<th>Difference to Brasília</th>
-<th>Overlap in a normal workday</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>New York, Toronto</td>
-<td>1–2 hours behind</td>
-<td>Almost the whole day</td>
-</tr>
-<tr>
-<td>Vancouver, Los Angeles</td>
-<td>4–5 hours behind</td>
-<td>Your morning, their afternoon</td>
-</tr>
-<tr>
-<td>Amsterdam</td>
-<td>4–5 hours ahead</td>
-<td>Your afternoon, their morning</td>
-</tr>
-</tbody></table>
-</div><p>Agree on two things up front: <strong>a fixed weekly call</strong> at a time that works for both sides, and <strong>an expected response time</strong> for messages (for example, same business day). With that in place, the gap becomes useful: you send feedback at the end of your day and wake up to the next round.</p>
-<h2 id="ask-for-a-process-not-a-portfolio-alone">Ask for a process, not a portfolio alone</h2>
-<p>A portfolio shows taste. A process shows whether the project will arrive on time. Good questions to ask any studio:</p>
+<p>Esse briefing de uma página economiza semanas de idas e vindas e deixa os orçamentos de estúdios diferentes comparáveis entre si.</p>
+<h2 id="peca-um-processo-nao-so-um-portfolio">Peça um processo, não só um portfólio</h2>
+<p>O portfólio mostra gosto. O processo mostra se o projeto vai chegar no prazo. Boas perguntas para fazer a qualquer estúdio:</p>
 <ol>
-<li>What are the phases, and what do I approve at the end of each one?</li>
-<li>How many rounds of revisions are included per phase?</li>
-<li>Who will actually work on my project, and who is my day-to-day contact?</li>
-<li>What do you need from me, and by when, to keep the schedule?</li>
-<li>What happens after launch: training, handover, support, maintenance?</li>
+<li>Quais são as etapas e o que eu aprovo no fim de cada uma?</li>
+<li>Quantas rodadas de ajuste estão incluídas em cada etapa?</li>
+<li>Quem vai trabalhar no meu projeto e quem é meu contato no dia a dia?</li>
+<li>O que vocês precisam de mim, e até quando, para manter o cronograma?</li>
+<li>O que acontece depois da entrega: treinamento, suporte, manutenção?</li>
 </ol>
-<p>You want specific answers with dates. &quot;We&#39;ll figure it out as we go&quot; is fine for a coffee chat, not for a contract.</p>
-<h2 id="put-it-in-a-contract-even-a-short-one">Put it in a contract (even a short one)</h2>
-<p>Working across borders makes a written agreement more important, not less. It does not need to be long, but it should cover:</p>
+<p>Respostas específicas, com datas, são bom sinal. &quot;A gente vai vendo&quot; funciona para um café, não para um contrato.</p>
+<h2 id="coloque-no-papel-mesmo-que-seja-curto">Coloque no papel (mesmo que seja curto)</h2>
+<p>Um contrato simples evita quase todos os desentendimentos. Ele deve deixar claro:</p>
 <ul>
-<li><strong>Scope.</strong> A list of what is included and, just as important, what is not.</li>
-<li><strong>Timeline and milestones.</strong> Linked to payments where possible.</li>
-<li><strong>Revisions and change requests.</strong> How extra work is quoted and approved.</li>
-<li><strong>Intellectual property.</strong> The contract should state that you own the final deliverables (logo files, design files, code) once the project is paid in full. Check how third-party items are handled, such as fonts, stock photos and plugins, which are licensed rather than owned.</li>
-<li><strong>Confidentiality.</strong> Especially if you share customer data or unreleased products.</li>
-<li><strong>Data protection.</strong> If the studio will touch personal data of your customers (for example, a store database or a mailing list), EU and UK law expects a data processing agreement. Ask for one.</li>
-<li><strong>Governing law and how disputes are handled.</strong> Agree on it in writing rather than assuming.</li>
+<li><strong>Escopo.</strong> O que está incluído e, tão importante quanto, o que não está.</li>
+<li><strong>Prazos e etapas.</strong> De preferência ligados aos pagamentos.</li>
+<li><strong>Ajustes e pedidos extras.</strong> Como um trabalho fora do escopo é orçado e aprovado.</li>
+<li><strong>Direitos autorais.</strong> Pela Lei de Direitos Autorais (Lei 9.610/98), a transferência dos direitos sobre uma criação precisa ser feita por escrito. Peça uma cláusula de cessão dos direitos patrimoniais sobre o logo, os layouts e o código depois do pagamento final. Fontes, fotos de banco de imagens e plugins costumam ser licenciados, não vendidos: confira como cada um entra no projeto.</li>
+<li><strong>Confidencialidade.</strong> Principalmente se você compartilhar dados de clientes ou planos que ainda não são públicos.</li>
+<li><strong>LGPD.</strong> Se o estúdio for acessar dados pessoais dos seus clientes (o banco de uma loja virtual, uma lista de e-mails), o contrato deve dizer como esses dados são tratados e protegidos.</li>
 </ul>
-<p>If you have a lawyer, a one-hour review of the studio&#39;s standard contract is money well spent.</p>
-<h2 id="payments-keep-them-boring">Payments: keep them boring</h2>
-<p>International payments are easy now. Most studios invoice in USD or EUR and accept bank transfer or services such as Wise or Payoneer, which usually cost much less than a traditional international wire. A common structure is:</p>
+<p>Se você tem um advogado ou contador de confiança, vale pedir uma leitura rápida antes de assinar.</p>
+<h2 id="pagamento-sem-surpresa">Pagamento sem surpresa</h2>
+<p>O formato mais comum em projetos de design e tecnologia é:</p>
 <ul>
-<li>a deposit to book the project (often 30–50%),</li>
-<li>one or two milestone payments,</li>
-<li>the final payment before handover of the source files.</li>
+<li>uma entrada para reservar a agenda (geralmente entre 30% e 50%),</li>
+<li>uma ou duas parcelas ligadas às etapas,</li>
+<li>o pagamento final antes da entrega dos arquivos abertos.</li>
 </ul>
-<p>Ask for proper invoices with the studio&#39;s legal name and tax ID, so your accountant can book them as a foreign service expense. Avoid paying the full amount up front for a new relationship, and avoid any arrangement that asks you to pay a personal account that does not match the company on the contract.</p>
-<h2 id="make-feedback-easy-to-give">Make feedback easy to give</h2>
-<p>Most delays in design projects are not caused by the studio. They happen while a draft waits for feedback. A few habits keep things moving:</p>
+<p>PIX, boleto e transferência funcionam bem. Peça <strong>nota fiscal de serviço</strong> em nome do CNPJ do estúdio, para lançar a despesa corretamente. Para uma relação nova, evite pagar 100% adiantado e desconfie de qualquer pedido para pagar em uma conta que não corresponde a quem assina o contrato.</p>
+<h2 id="facilite-o-feedback">Facilite o feedback</h2>
+<p>A maior parte dos atrasos não acontece com o estúdio. Acontece enquanto uma versão espera aprovação. Alguns hábitos que ajudam:</p>
 <ul>
-<li>Name <strong>one decision maker</strong> on your side. Collect opinions internally, then send one consolidated round.</li>
-<li>Give feedback <strong>on the goal, not the taste</strong>. &quot;This headline won&#39;t make sense to a dentist in Ohio&quot; is more useful than &quot;I don&#39;t like it&quot;.</li>
-<li>Use the tool the studio proposes (Figma comments, a shared doc, a project board) instead of scattering notes across email and chat.</li>
+<li>Defina <strong>uma pessoa</strong> para decidir do seu lado. Junte as opiniões internamente e envie uma rodada só.</li>
+<li>Comente <strong>pelo objetivo, não pelo gosto</strong>. &quot;Esse título não vai fazer sentido para quem procura dentista em Curitiba&quot; ajuda mais do que &quot;não gostei&quot;.</li>
+<li>Use a ferramenta que o estúdio propuser (Figma, um documento compartilhado, um quadro de tarefas) em vez de espalhar comentários por e-mail, áudio e direct.</li>
 </ul>
-<h2 id="red-flags">Red flags</h2>
+<h2 id="sinais-de-alerta">Sinais de alerta</h2>
 <ul>
-<li>No written scope or contract, just a price.</li>
-<li>A quote that arrives before anyone asked about your goals.</li>
-<li>You can&#39;t tell who will actually do the work.</li>
-<li>They want to keep the domain, hosting or ad accounts in their name.</li>
-<li>No plan for what happens after launch.</li>
+<li>Não existe escopo escrito, só um preço.</li>
+<li>O orçamento chega antes de alguém perguntar sobre o seu objetivo.</li>
+<li>Você não sabe quem vai fazer o trabalho.</li>
+<li>O estúdio quer registrar o domínio, a hospedagem ou as contas de anúncio no nome dele.</li>
+<li>Ninguém fala sobre o que acontece depois do lançamento.</li>
 </ul>
-<p>Domains, hosting, analytics and ad accounts should always be registered in <strong>your</strong> company&#39;s name, with the studio added as a user. That single rule prevents most painful break-ups.</p>
-<h2 id="a-simple-way-to-start">A simple way to start</h2>
-<p>If you&#39;re unsure, start small. A paid discovery phase or a brand and website audit gives you a clear plan, a fixed quote for the full project and a feel for how the team communicates, before you commit to the full budget.</p>
-<p>Thinking about a project? <a href="mailto:mauvtechedesign@gmail.com">Write to us</a> with your one-page brief and we&#39;ll reply with questions, a process and a timeline.</p>
+<p>Domínio, hospedagem, Google Analytics e contas de anúncio devem estar sempre no <strong>seu</strong> CPF ou CNPJ, com o estúdio adicionado como usuário. Domínios .com.br, por exemplo, são registrados no Registro.br em nome do titular. Essa regra simples evita a maioria dos términos traumáticos.</p>
+<h2 id="um-jeito-simples-de-comecar">Um jeito simples de começar</h2>
+<p>Se ainda estiver em dúvida, comece pequeno. Uma etapa de diagnóstico, ou uma auditoria do site e da marca atuais, entrega um plano claro, um orçamento fechado para o projeto completo e uma boa noção de como o estúdio se comunica, antes de você comprometer o investimento inteiro.</p>
+<p>Tem um projeto em mente? <a href="mailto:mauvtechedesign@gmail.com">Escreva para a gente</a> com o seu briefing de uma página e respondemos com perguntas, processo e prazo.</p>
 ]]></content:encoded>
   </item>
 </channel>
