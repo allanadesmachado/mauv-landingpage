@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add blog privacy sitemap.xml robots.txt
+          git add -A blog en/blog sitemap.xml robots.txt
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
           git commit -m "Atualiza blog gerado"
           git push

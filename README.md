@@ -10,16 +10,24 @@ A seção **Projetos** está comentada no `index.html` até termos cases reais; 
 
 Publicado via GitHub Pages (branch `main`, pasta raiz).
 
-## Blog (MAUV Journal)
+## Idiomas
 
-**Publicar um post:** crie `content/posts/meu-post.md` e faça commit na `main`.
+- Português (Brasil): `/` e `/blog/`
+- Inglês (EUA, Canadá, Holanda): `/en/` e `/en/blog/`
+
+O seletor PT / EN no topo leva para a mesma página no outro idioma. As páginas iniciais (`index.html` e `en/index.html`) são escritas à mão, cada uma com texto próprio para o seu público (não é tradução literal).
+
+## Blog
+
+**Publicar um post:** crie `content/posts/pt/meu-post.md` (ou `content/posts/en/...`) e faça commit na `main`.
 
 ```md
 ---
 title: "Título (até ~60 caracteres)"
 description: "Resumo para o Google, 50 a 160 caracteres."
 date: 2027-01-15
-tags: [website, pricing]
+tags: [site, preço]
+key: preco-de-site        # mesmo valor na versão do outro idioma (liga as duas no seletor e no hreflang)
 cover: assets/minha-capa.jpg      # opcional (1600×900); exige cover_alt
 cover_alt: "Descrição da imagem"
 draft: true                        # remova para publicar
@@ -28,11 +36,14 @@ draft: true                        # remova para publicar
 Texto em Markdown. Use ## para seções (o título já é o h1).
 ```
 
-A GitHub Action **Build blog** gera `blog/`, `privacy/`, `sitemap.xml`, `robots.txt` e os feeds (`blog/feed.xml`, `blog/feed.json`) e faz commit. Para testar no computador: `npm install && npm run build`.
+A GitHub Action **Build blog** gera `blog/`, `en/blog/`, `sitemap.xml`, `robots.txt` e os feeds e faz commit. Para testar no computador: `npm install && npm run build`.
 
-SEO incluído: title e description únicos, canonical, Open Graph/Twitter, JSON-LD (BlogPosting, Organization, BreadcrumbList), sitemap, RSS, URLs limpas, sumário com âncoras, alt obrigatório em imagens (o build falha sem ele). Endereço do site e caminho base ficam em `site.config.json` (troque ao usar domínio próprio).
+SEO incluído: title e description únicos, canonical, hreflang (pt-BR, en, x-default) nas páginas e no sitemap, Open Graph/Twitter, JSON-LD (BlogPosting, Organization, BreadcrumbList), RSS por idioma, URLs limpas, sumário com âncoras, alt obrigatório em imagens. Endereço do site e caminho base ficam em `site.config.json` (troque ao usar domínio próprio).
 
-## Newsletter
+## Newsletter (desligada)
+
+O formulário está fora do site (`"newsletter": false` em `site.config.json`). O código continua pronto. Ao religar: ajuste `SITE_URL`/feed na edge function para o feed do idioma desejado (`en/blog/feed.json` ou `blog/feed.json`) e recrie as páginas de confirmação e o aviso de privacidade (estão no histórico do PR 1).
+
 
 - Formulário → edge function `newsletter` no Supabase (`supabase/functions/newsletter`), tabelas em `supabase/migrations`.
 - Dupla confirmação (double opt-in), descadastro em um clique, aviso de privacidade em `/privacy/`.

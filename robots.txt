@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /mauv-landingpage/blog/unsubscribe/
-Disallow: /mauv-landingpage/blog/subscribed/
 
 Sitemap: https://allanadesmachado.github.io/mauv-landingpage/sitemap.xml
