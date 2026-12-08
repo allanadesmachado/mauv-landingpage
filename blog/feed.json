@@ -1,0 +1,23 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "MAUV Journal",
+  "home_page_url": "https://allanadesmachado.github.io/mauv-landingpage/blog/",
+  "feed_url": "https://allanadesmachado.github.io/mauv-landingpage/blog/feed.json",
+  "description": "Practical notes on websites, e-commerce and brand identity for small businesses in the US, Canada and the Netherlands, from a design and technology studio.",
+  "language": "en",
+  "items": [
+    {
+      "id": "hiring-a-design-studio-abroad",
+      "url": "https://allanadesmachado.github.io/mauv-landingpage/blog/hiring-a-design-studio-abroad/",
+      "title": "Hiring a design studio abroad: a practical guide",
+      "summary": "How to hire a design or web studio in another country without surprises: scoping, time zones, contracts, IP, payments and red flags.",
+      "date_published": "2026-12-08T12:00:00Z",
+      "date_modified": "2026-12-08T12:00:00Z",
+      "tags": [
+        "hiring",
+        "process",
+        "international"
+      ]
+    }
+  ]
+}
